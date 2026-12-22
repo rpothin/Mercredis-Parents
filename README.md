@@ -14,8 +14,4 @@ Ce dépôt contient les ressources des mercredi parents organisées par les pare
 
 ## Proposer une idée ou poser une question
 
-Utilisez les [Discussions](https://github.com/rpothin/Mercredis-Parents/discussions) pour partager une idée ou poser une question. Ouvrez une [issue](https://github.com/rpothin/Mercredis-Parents/issues) pour une proposition concrète et exploitable.
-
-Les demandes de changements sont les bienvenues, mais les PR d'implémentation de la communauté ne sont pas sollicitées : le propriétaire du dépôt conserve la main sur leur réalisation. Les PR du propriétaire et les PR automatisées de maintenance restent utilisées.
-
-Consultez [CONTRIBUTING.md](CONTRIBUTING.md) pour les consignes de participation et [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) pour les règles de conduite et de modération.
+Pour choisir le bon canal et connaître les règles de participation, consultez [CONTRIBUTING.md](CONTRIBUTING.md). Le [Code de conduite](CODE_OF_CONDUCT.md) s'applique à toutes les contributions.

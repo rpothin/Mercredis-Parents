@@ -11,3 +11,7 @@ Les activités peuvent être variées : bricolage, jeux, lecture, cuisine, activ
 ## Que peut on trouver ici ?
 
 Ce dépôt contient les ressources des mercredi parents organisées par les parents Pothin Zagala - Morgane et Raphael - durant les années ou leurs enfants étaient à l'école Rose-des-Vents.
+
+## Proposer une idée ou poser une question
+
+Pour choisir le bon canal et connaître les règles de participation, consultez [CONTRIBUTING.md](CONTRIBUTING.md). Le [Code de conduite](CODE_OF_CONDUCT.md) s'applique à toutes les contributions.

@@ -12,9 +12,9 @@ Le harcèlement, les attaques personnelles, les propos discriminatoires, les men
 
 ## Portée et signalement
 
-Ce code s'applique aux Discussions, issues, commentaires et PR du dépôt, ainsi qu'aux personnes qui le représentent officiellement.
+Ce code s'applique aux Discussions, commentaires et PR du dépôt, ainsi qu'aux personnes qui le représentent officiellement.
 
-Pour signaler un contenu ou un comportement lié au dépôt, ouvrez le menu du contenu concerné et choisissez **Report content**. Sur une issue, une PR ou un commentaire, choisissez **Report to repository admins** si cette option est proposée pour transmettre un signalement privé aux responsables sans créer de fil public. Pour une Discussion, si cette option n'est pas proposée ou si le signalement concerne le propriétaire, suivez le formulaire de signalement de GitHub et choisissez le signalement à GitHub Support lorsqu'il est disponible. Consultez [les consignes de signalement de GitHub](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam) pour les étapes détaillées.
+Pour signaler un contenu ou un comportement lié au dépôt, ouvrez le menu du contenu concerné et choisissez **Report content**. Sur une PR ou un commentaire, choisissez **Report to repository admins** si cette option est proposée pour transmettre un signalement privé aux responsables sans créer de fil public. Pour une Discussion, si cette option n'est pas proposée ou si le signalement concerne le propriétaire, suivez le formulaire de signalement de GitHub et choisissez le signalement à GitHub Support lorsqu'il est disponible. Consultez [les consignes de signalement de GitHub](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam) pour les étapes détaillées.
 
 N'affichez pas de renseignements personnels ni le détail d'un signalement dans un fil public. Les signalements seront examinés avec discrétion, mais leur confidentialité complète et leur délai de traitement ne peuvent pas être garantis.
 

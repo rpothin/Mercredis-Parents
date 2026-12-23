@@ -14,4 +14,4 @@ Ce dépôt contient les ressources des mercredi parents organisées par les pare
 
 ## Proposer une idée ou poser une question
 
-Pour choisir le bon canal et connaître les règles de participation, consultez [CONTRIBUTING.md](CONTRIBUTING.md). Le [Code de conduite](CODE_OF_CONDUCT.md) s'applique à toutes les contributions.
+Pour choisir le bon canal et connaître les règles de participation, consultez [CONTRIBUTING.md](CONTRIBUTING.md). Le [Code de conduite](CODE_OF_CONDUCT.md) s'applique à toutes les contributions. Pour signaler une vulnérabilité de façon privée, consultez la [politique de sécurité](SECURITY.md).
